@@ -25,6 +25,3 @@ The following demonstrates selecting some records from Dynamics Crm.
                 }
             }
 ```
-
-Supported SQL
-
