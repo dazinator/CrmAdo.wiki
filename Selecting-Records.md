@@ -1,7 +1,5 @@
 The following demonstrates selecting some records from Dynamics Crm.
 
-Before using this sample code, make sure you set up.
-
 ```csharp
             var dbprovider = DbProviderFactories.GetFactory(CrmDbProviderFactory.Invariant);
             var connectionString = ConfigurationManager.ConnectionStrings["CrmOrganisation"];
