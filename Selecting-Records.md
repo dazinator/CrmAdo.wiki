@@ -1,6 +1,6 @@
 The following demonstrates selecting some records from Dynamics Crm.
 
-It assumes you have added the [NuGet package](https://www.nuget.org/packages/CrmAdo/) to your project, and set the "CrmOrganisation" connection string in your app / web config file.
+Before using this sample code, make sure you set up.
 
 ```csharp
             var dbprovider = DbProviderFactories.GetFactory(CrmDbProviderFactory.Invariant);
