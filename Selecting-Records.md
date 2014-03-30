@@ -18,7 +18,7 @@ The following demonstrates selecting some records from Dynamics Crm.
                         resultCount++;
                         var contactId = (Guid)reader["contactid"];
                         var firstName = (string)reader["firstname"];
-                        var lastName = reader.GetString(2);
+                        var lastName = (string)reader["lastname"];
                         Console.WriteLine("{0} {1} {2}", contactId, firstName, lastName);
                     }
                     Console.WriteLine("There were " + resultCount + " results..");
