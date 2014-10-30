@@ -8,13 +8,13 @@ So, the important difference between my "Almost SemVer" and SemVer is that I am 
 
 Therefore my NuGet package version numbers will look like:
 
-1.0.1
-1.0.2
-1.1.3
-1.1.4
-2.0.5
-2.0.6
-2.1.7
+* 1.0.1
+* 1.0.2
+* 1.1.3
+* 1.1.4
+* 2.0.5
+* 2.0.6
+* 2.1.7
 
 Note the third digit which in SemVer would ordinarily be the Patch version - but in my case is actually the Build Number. In SemVer it would normally be reset to 0 whenever the Major or Minor digit was incremented but in my case it is always incrementing from version to version.
 
