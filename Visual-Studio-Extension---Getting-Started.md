@@ -8,9 +8,11 @@ You can add a connection to a CRM 2011 or 2013 instance via Server Explorer.
 
 1. Go to Server Explorer --> Add a new Database Connection.
 2. Select the "CrmAdo" provider from the list of ADO.NET data providers. 
-3. Enter in your CRM connection string details. (The easiest way is to put a valid Crm Connection string in the "connection string" field - and then everything else will populate from that.)
+3. Enter in your CRM connection details. (The quickest / easiest way to do this is to paste a valid Crm Connection string into the "connection string" field)
 
 ![](https://github.com/dazinator/CrmAdo/blob/master/src/Images/crmadoconnect.PNG)
+
+_For examples of CRM connection strings see: [Simplified connection to Microsoft Dynamics CRM](http://msdn.microsoft.com/en-gb/library/gg695810.aspx )_
 
 4. Once connected, you can browse all the entities and attributes:
 
