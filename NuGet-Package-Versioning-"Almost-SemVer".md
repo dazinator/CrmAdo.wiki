@@ -18,7 +18,7 @@ Therefore my NuGet package version numbers will look like:
 
 Note the third digit which in SemVer would ordinarily be the Patch version - but in my case is actually the Build Number. In SemVer it would normally be reset to 0 whenever the Major or Minor digit was incremented but in my case it is always incrementing from version to version.
 
-Pro's: Most of the time, I don't have to worrk about manually incrementing package version numbers - a newer build will always produce an incremental package version number with no effort on my part. However I still have to remember to manually increment the Major / Minor numbers appropriately to convey the necessary semantics to consumers about breaking changes (Major), or new backwards compatible features (Minor).
+Pro's: Most of the time, I don't have to worry about manually incrementing package version numbers - a newer build will always produce an incremental package version number with no effort on my part. However I still have to remember to manually increment the Major / Minor numbers appropriately to convey the necessary semantics to consumers about breaking changes (Major), or new backwards compatible features (Minor).
 
 Cons: People may be a little confused if they see that the 3rd digit doesn't ever reset. 
 
