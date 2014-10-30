@@ -22,7 +22,7 @@ _The quickest / easiest way to enter the connection details is to paste a valid 
 
 ![](https://github.com/dazinator/CrmAdo/blob/master/src/Images/ServerExplorerPlugins.PNG)
  
-6. Clicking on an Entity / Attribute / Plugin node in server explorer will show you all of the related CRM metadata in the Properties window. Hit F8 to bring up the properties window if it isn't already open. For example selecting the "annotation" entity will show:
+6. Clicking on an Entity / Attribute / Plugin node in server explorer will show you all of the related CRM metadata in the Properties window. Hit F4 to bring up the properties window if it isn't already open. For example selecting the "annotation" entity will show:
 
 ![](https://github.com/dazinator/CrmAdo/blob/master/src/Images/ServerExplorerProperties.PNG)
 
