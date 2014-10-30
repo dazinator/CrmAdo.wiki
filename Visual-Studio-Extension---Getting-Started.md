@@ -7,7 +7,7 @@ The visual studio extension for CrmAdo has various features to make your life wo
 You can add a connection to a CRM 2011 or 2013 instance via Server Explorer. 
 
 1. Go to Server Explorer --> Add a new Database Connection.
-2. Select the "CrmAdo" provider from the list of ADO.NET data providers. 
+2. For "Data Source", select the "CrmAdo" provider from the list of ADO.NET data providers. 
 3. Enter in your CRM connection details. (The quickest / easiest way to do this is to paste a valid Crm Connection string into the "connection string" field)
 
 ![](https://github.com/dazinator/CrmAdo/blob/master/src/Images/crmadoconnect.PNG)
