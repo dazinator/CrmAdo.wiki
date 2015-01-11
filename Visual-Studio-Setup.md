@@ -1,14 +1,30 @@
-# Install the PFX Key
+# Building and How to Install the PFX Key
 
-The CrmAdo assemblies are signed using a "Key.pfx" file.
+During the build process, the CrmAdo assemblies are first delay signed using the "Key.snk" file present in the project.
 
-If you know the password, you can install "Key.pfx" onto your machine, or the build machines.
+They are then re-signed, by referencing a particular key container name: `VS_KEY_ABAB1234ABAB1234`
 
-If you don't know the password, you must generate a new key (see project property pages in VS) and install that one.
+In order for this to work:
 
-**Important:** You must install the pfx key file using sn.exe command line utility so that you can explicitly name the container that the key file is installed to. This is because there are MSBUILD scripts that use this container name. To do this you need to run:
+1. The "Key.pfx" file must be installed into a key container named `VS_KEY_ABAB1234ABAB1234` on the machine you are building from.
+2. The "Key.snk" file in the project, must be the public key that was extracted from the "Key.pfx" file.
 
-`sn -i myPfxFile VS_KEY_ABAB1234ABAB1234`
+## Step 1 - Install Key.pfx
+Install the "Key.pfx" file onto the machine you are building from using the following command:
 
-`VS_KEY_ABAB1234ABAB1234` is the container name that is used in the MSBuild targets that run After Build of the CrmAdo project. These scripts perform an ILMERGE and delay signing, one the merged assembly is output, the merged assembly is re-signed using sn.exe -Rsa command, and the keycontainer name is used explicitly (VS_KEY_ABAB1234ABAB1234) - this allows the build the sign the assemblies without prompting for the password every time.
+`sn -i pathtopfxfile\Key.pfx VS_KEY_ABAB1234ABAB1234`
 
+You will be prompted for the password as Key.pfx is password protected. 
+
+### If you do not know the password
+_If you do not know the password then you will need to create a new Key.pfx, and a new Key.snk.
+
+1. From the project properties page in Visual Studio, under the "Signing" tab, where is says "choose a strong named key file", select "New" from the drop down. Create a new password protected key file.
+
+2. Run `sn.exe -p yournew.pfx Key.snk` to extract the public key to a file named `Key.snk`
+
+3. Make sure the project is now being signed with your new Strongly named key file, and also replace the existing Key.snk file with your new one.
+
+4. Run `sn -i pathtoyourpfxfile\Key.pfx VS_KEY_ABAB1234ABAB1234` to install your new pfx key file into the key container named `VS_KEY_ABAB1234ABAB1234`._
+
+Once you have done this, you should be able to build the project.
