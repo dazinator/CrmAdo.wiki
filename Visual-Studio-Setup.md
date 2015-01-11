@@ -17,7 +17,7 @@ Install the "Key.pfx" file onto the machine you are building from using the foll
 You will be prompted for the password as Key.pfx is password protected. 
 
 ### If you do not know the password
-_If you do not know the password then you will need to create a new Key.pfx, and a new Key.snk.
+If you do not know the password then you will need to create a new Key.pfx, and a new Key.snk.
 
 1. From the project properties page in Visual Studio, under the "Signing" tab, where is says "choose a strong named key file", select "New" from the drop down. Create a new password protected key file.
 
@@ -25,6 +25,6 @@ _If you do not know the password then you will need to create a new Key.pfx, and
 
 3. Make sure the project is now being signed with your new Strongly named key file, and also replace the existing Key.snk file with your new one.
 
-4. Run `sn -i pathtoyourpfxfile\Key.pfx VS_KEY_ABAB1234ABAB1234` to install your new pfx key file into the key container named `VS_KEY_ABAB1234ABAB1234`._
+4. Run `sn -i pathtoyourpfxfile\Key.pfx VS_KEY_ABAB1234ABAB1234` to install your new pfx key file into the key container named `VS_KEY_ABAB1234ABAB1234`.
 
 Once you have done this, you should be able to build the project.
