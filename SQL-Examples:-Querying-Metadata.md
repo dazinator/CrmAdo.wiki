@@ -27,7 +27,7 @@ SELECT a.LogicalName FROM EntityMetadata AS e INNER JOIN AttributeMetadata a ON 
 
 ## Querying Relationship Metadata
 
-To query metadata about `One To Many`, or `Many to Many` relationships, you need to INNER JOIN to `onetomanyrelationshipmetadata`
+To query metadata about `One To Many`, or `Many to Many` relationships, you need to INNER JOIN to `onetomanyrelationshipmetadata` or `manytomanyrelationshipmetadata` respectively.
 
 For example to select metadata for all one to many relationships for the `account` entity:
 
@@ -36,4 +36,3 @@ For example to select metadata for all one to many relationships for the `accoun
 SELECT o.* FROM entitymetadata e INNER JOIN onetomanyrelationshipmetadata o ON e.MetadataId = o.MetadataId WHERE e.LogicalName = 'account'
 
 ```
-
