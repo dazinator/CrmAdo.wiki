@@ -2,7 +2,7 @@
 
 CrmAdo is an ADO.NET data provider for Dynamics Crm. 
 
-It allows you to use standard ADO.NET code to interact with a Dynamics CRM 2011 or 2013 organisation. To Get Started see: [here](http://dazinator.github.io/CrmAdo/)
+It allows you to use standard ADO.NET code to interact with a Dynamics CRM 2011 / 2013 / 2015 organisation. To Get Started see: [here](http://dazinator.github.io/CrmAdo/)
 
 # Visual Studio Integration?
 
