@@ -41,3 +41,5 @@ CREATE TABLE new_MyEntity(new_MyEntityId UNIQUEIDENTIFIER PRIMARY KEY, new_MyEnt
 ```
 
 Note: 'new_' in the above example is the CRM publisher prefix. You can create your own publisher prefix in CRM by Inserting  a new Publisher record with your own prefix.
+
+You must issue a CREATE TABLE statment with an ID column, and a NAME column - as all entities in CRM must be created with these 2 fields initially. Only after the entity has been created, can you alter it by adding in more columns. This can be done by using the ALTER statement.
