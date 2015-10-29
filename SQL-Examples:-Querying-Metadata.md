@@ -1,4 +1,4 @@
-The following shows some example SQL that can be used to query various properties of CRM entity metadata.
+You can select entity metadata using SQL like the following:
 
 ```sql
 SELECT e.MetadataId, e.HasChanged, e.ActivityTypeMask, e.Attributes, e.AutoRouteToOwnerQueue, e.CanBeInManyToMany, e.CanBePrimaryEntityInRelationship, 
@@ -13,3 +13,10 @@ FROM EntityMetadata AS e
 ```
 
 Obviously you can add a WHERE clause to this refine the query for particular entities only etc.
+
+If you need Attribute metadata you can INNER JOIN to AttributeMetadata. The following query selects the logical attribute name for attributes of the `contact` entity:
+
+```sql
+SELECT a.LogicalName FROM EntityMetadata AS e INNER JOIN AttributeMetadata a ON e.MetadataId = a.MetadataId WHERE e.LogicalName = 'contact'
+
+```
