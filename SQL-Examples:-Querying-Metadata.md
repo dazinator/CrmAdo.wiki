@@ -1,4 +1,6 @@
-You can select entity metadata using SQL like the following:
+## Querying Entity Metadata
+
+You can query metadata at the `Entity` level using SQL commands like the following:
 
 ```sql
 SELECT e.MetadataId, e.HasChanged, e.ActivityTypeMask, e.Attributes, e.AutoRouteToOwnerQueue, e.CanBeInManyToMany, e.CanBePrimaryEntityInRelationship, 
@@ -14,9 +16,24 @@ FROM EntityMetadata AS e
 
 Obviously you can add a WHERE clause to this refine the query for particular entities only etc.
 
-If you need Attribute metadata you can INNER JOIN to AttributeMetadata. The following query selects the logical attribute name for attributes of the `contact` entity:
+## Querying Attribute Metadata
+
+To query metadata at the attribute level, you need to do an INNER JOIN to `AttributeMetadata`. The following query demonstrates selecting the logical attribute name for all attributes of the `contact` entity:
 
 ```sql
 SELECT a.LogicalName FROM EntityMetadata AS e INNER JOIN AttributeMetadata a ON e.MetadataId = a.MetadataId WHERE e.LogicalName = 'contact'
+```
+
+
+## Querying Relationship Metadata
+
+To query metadata about `One To Many`, or `Many to Many` relationships, you need to INNER JOIN to `onetomanyrelationshipmetadata`
+
+For example to select metadata for all one to many relationships for the `account` entity:
+
+```sql
+
+SELECT o.* FROM entitymetadata e INNER JOIN onetomanyrelationshipmetadata o ON e.MetadataId = o.MetadataId WHERE e.LogicalName = 'account'
 
 ```
+
